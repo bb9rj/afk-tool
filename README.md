@@ -4,6 +4,10 @@ A small AutoHotkey v2 utility that detects multiple Roblox windows, arranges the
 
 The script operates entirely at the desktop/OS level: it moves and activates windows and sends normal input events (clicks and keystrokes) to them. It does not modify any program files or memory.
 
+![AFK Tool: Settings, Default Actions and main window](screenshots/ui-preview.png)
+
+*Left to right: the Settings dialog, the Actions dialog and the main window.*
+
 -----------------------------------------------------------------------
 
 ## Features
