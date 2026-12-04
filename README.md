@@ -182,7 +182,7 @@ When started (F7):
 ## Installation
 
 1. Install [AutoHotkey v2](https://www.autohotkey.com/).
-2. Save `afk tool 26.ahk` anywhere on your machine.
+2. Save `afk tool 30.ahk` anywhere on your machine.
 3. Double-click the `.ahk` file to run.
 4. Press F7 to start, F6 to stop, F8 to exit.
 
